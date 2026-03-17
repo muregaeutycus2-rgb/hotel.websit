@@ -1,0 +1,42 @@
+body{
+font-family: Arial;
+text-align:center;
+background:#f4f4f4;
+}
+
+nav{
+background:#333;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:gold;
+}
+
+button{
+padding:10px 20px;
+background:gold;
+border:none;
+cursor:pointer;
+}
+
+body{
+    font-family: Arial;
+    margin:0;
+    padding:0;
+
+    background-image: url("images/hotel.jpeg");
+    background-size: cover;       /* makes it fill screen */
+    background-position: center;  /* centers image */
+    background-repeat: no-repeat; /* prevents repeating */
+    background-attachment: fixed; /* stays fixed while scrolling */
+
+    color: blue;
+}
